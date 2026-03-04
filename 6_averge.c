@@ -1,0 +1,7 @@
+#include <stdio.h>
+int main(){
+    int a, b;
+    scanf("%d %d", &a, &b);
+    double average = (a + b) / 2.0;
+    printf("平均值为%f\n", average);
+}
